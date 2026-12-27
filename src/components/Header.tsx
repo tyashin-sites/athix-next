@@ -1,7 +1,7 @@
 import Link from 'next/link';
-import Image from 'next/image';
 import { Phone } from 'lucide-react';
 import { siteConfig, WHATSAPP_URL, TEL_URL, CTA_LABEL } from '@/config/site';
+import { BrandMark } from './BrandMark';
 import { MobileNav } from './MobileNav';
 import { HeaderFX } from './motion/HeaderFX';
 
@@ -13,15 +13,7 @@ export function Header({ hasPosts }: { hasPosts: boolean }) {
       <div className="header-bar container-x flex items-center justify-between gap-4">
         <Link href="/" className="header-logo flex items-center shrink-0" aria-label={`${siteConfig.name} — home`}>
           {/* The bar is always brand blue (#285B92), so the light lockup in both themes. */}
-          <Image
-            src="/brand/logo-light.webp"
-            alt={siteConfig.name}
-            width={1200}
-            height={332}
-            priority
-            unoptimized
-            className="h-9 w-auto"
-          />
+          <BrandMark priority className="h-9 w-auto" />
         </Link>
 
         <nav aria-label="Primary" className="hidden xl:flex items-center gap-6">
