@@ -3,6 +3,7 @@ import { bodyFont, headingFont, monoFont } from '@/lib/fonts';
 import { siteConfig } from '@/config/site';
 import { SITE, siteUrl } from '@/lib/seo';
 import { getBlogHasPosts } from '@/lib/blog';
+import { BrandKitStyle } from '@/components/BrandKitStyle';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { MobileCtaBar } from '@/components/MobileCtaBar';
@@ -64,6 +65,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     <html lang="en-CA" className={`${bodyFont.variable} ${headingFont.variable} ${monoFont.variable}`}>
       <head>
         <style dangerouslySetInnerHTML={{ __html: FIRST_FRAME_CSS }} />
+        <BrandKitStyle />
       </head>
       <body className="font-body bg-background text-foreground antialiased">
         <a href="#main-content" className="skip-link">

@@ -1,9 +1,9 @@
 import Link from 'next/link';
-import Image from 'next/image';
 import { MapPin, Phone, Mail, MessageCircle } from 'lucide-react';
 import { siteConfig, WHATSAPP_URL, TEL_URL, TEL2_URL, GOOGLE_REVIEW_URL, MAILTO_URL, MAPS_LINK_URL, CTA_LABEL } from '@/config/site';
 import { SERVICES } from '@/data/services';
 import { CONDITIONS } from '@/data/conditions';
+import { BrandMark } from '@/components/BrandMark';
 import { HoursTable } from '@/components/HoursTable';
 
 export function Footer({ hasPosts }: { hasPosts: boolean }) {
@@ -13,7 +13,7 @@ export function Footer({ hasPosts }: { hasPosts: boolean }) {
       <div className="container-x relative pt-16 pb-10">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <Image src="/brand/logo-light.webp" alt={siteConfig.name} width={1200} height={332} className="h-10 w-auto" unoptimized />
+            <BrandMark className="h-10 w-auto" />
             <p className="mt-5 text-white/75 max-w-sm leading-relaxed">{siteConfig.tagline}</p>
             <ul className="mt-6 space-y-3 text-[15px]">
               <li className="flex gap-3">
