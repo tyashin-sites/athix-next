@@ -68,7 +68,7 @@ export const CONDITIONS: ConditionRegion[] = [
     ],
     relatedServices: ['strength-mobility-stretching', 'soft-tissue-myofascial-release', 'dry-needling-acupuncture', 'joint-mobilization-manipulation'],
     metaDescription:
-      'Physiotherapy for shoulder pain, rotator cuff injuries, frozen shoulder, tennis elbow, golfer’s elbow and wrist injuries in Burlington. Athix Physio & Sports Rehab.',
+      'Physiotherapy for shoulder pain, rotator cuff injuries, frozen shoulder, tennis elbow, golfer’s elbow and wrist injuries in Burlington.',
   },
   {
     slug: 'back-and-spine',
@@ -143,7 +143,7 @@ export const CONDITIONS: ConditionRegion[] = [
     ],
     relatedServices: ['pre-and-post-surgical-rehabilitation', 'strength-mobility-stretching', 'joint-mobilization-manipulation', 'soft-tissue-myofascial-release'],
     metaDescription:
-      'Physiotherapy for knee pain, patellofemoral pain, meniscus and ligament injuries, tendon injuries and post-surgical knee rehabilitation in Burlington. Athix Physio & Sports Rehab.',
+      'Physiotherapy for knee pain, patellofemoral pain, meniscus and ligament injuries, tendon injuries and post-surgical knee rehabilitation in Burlington.',
   },
   {
     slug: 'ankle-and-foot',

@@ -12,7 +12,7 @@ import { CtaBand } from '@/components/CtaBand';
 export const metadata = pageMetadata({
   title: 'Insurance & Billing',
   description:
-    'Insurance and billing at Athix Physio & Sports Rehab, Burlington: extended health benefits, direct billing to all major insurers where your plan allows, no referral needed, and fees on request.',
+    'Physiotherapy insurance and billing in Burlington: extended health benefits, direct billing where your plan allows, no referral needed, and fees on request.',
   path: '/insurance-and-billing',
 });
 

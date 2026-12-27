@@ -47,7 +47,7 @@ export const SERVICES: Service[] = [
       'A home plan so the changes made in the session carry over into daily life and training.',
     ],
     metaDescription:
-      'Neuro-fascial release physiotherapy in Burlington, ON — hands-on techniques addressing how the nervous system, fascia and movement patterns interact. Athix Physio & Sports Rehab.',
+      'Neuro-fascial release physiotherapy in Burlington, ON — hands-on techniques addressing how the nervous system, fascia and movement patterns interact.',
   },
   {
     slug: 'soft-tissue-myofascial-release',
@@ -70,7 +70,7 @@ export const SERVICES: Service[] = [
       'Stretching and mobility exercises to maintain the gains between visits.',
     ],
     metaDescription:
-      'Soft tissue and myofascial release in Burlington — hands-on physiotherapy for muscle tension, tissue restriction and limited mobility. Athix Physio & Sports Rehab.',
+      'Soft tissue and myofascial release in Burlington — hands-on physiotherapy for muscle tension, tissue restriction and limited mobility.',
   },
   {
     slug: 'dry-needling-acupuncture',
@@ -94,7 +94,7 @@ export const SERVICES: Service[] = [
       'Needling is combined with movement and exercise — it is one part of the plan, not the whole plan.',
     ],
     metaDescription:
-      'Dry needling and medical acupuncture in Burlington, ON, delivered by a registered physiotherapist authorized by the College of Physiotherapists of Ontario. Athix Physio & Sports Rehab.',
+      'Dry needling and medical acupuncture in Burlington, ON, delivered by a registered physiotherapist authorized by the College of Physiotherapists of Ontario.',
   },
   {
     slug: 'sports-acupuncture',
@@ -116,7 +116,7 @@ export const SERVICES: Service[] = [
       'Integration with strength, mobility, and sport-specific rehabilitation work.',
     ],
     metaDescription:
-      'Sports acupuncture in Burlington — acupuncture and needling techniques integrated into sports rehabilitation and recovery programs at Athix Physio & Sports Rehab.',
+      'Sports acupuncture in Burlington — acupuncture and needling techniques integrated into sports rehabilitation and recovery programs at Athix.',
   },
   {
     slug: 'joint-mobilization-manipulation',
@@ -140,7 +140,7 @@ export const SERVICES: Service[] = [
       'Mobility and control exercises to maintain the improved range.',
     ],
     metaDescription:
-      'Joint mobilization and manipulation in Burlington, ON — hands-on physiotherapy to improve joint mobility and restore functional movement. Athix Physio & Sports Rehab.',
+      'Joint mobilization and manipulation in Burlington, ON — hands-on physiotherapy to improve joint mobility and restore functional movement.',
   },
   {
     slug: 'strength-mobility-stretching',
@@ -163,7 +163,7 @@ export const SERVICES: Service[] = [
       'Regular progression as your capacity improves.',
     ],
     metaDescription:
-      'Strength, mobility and stretching programs in Burlington — progressive, individualized exercise prescription from a registered physiotherapist. Athix Physio & Sports Rehab.',
+      'Strength, mobility and stretching programs in Burlington — progressive, individualized exercise prescription from a registered physiotherapist.',
   },
   {
     slug: 'cupping-therapy',
@@ -204,7 +204,7 @@ export const SERVICES: Service[] = [
       'Sessions remain centred on assessment, hands-on care, and exercise.',
     ],
     metaDescription:
-      'Therapeutic ultrasound, IFC and NMES in Burlington — modalities incorporated when clinically indicated within an individualized physiotherapy plan. Athix Physio & Sports Rehab.',
+      'Therapeutic ultrasound, IFC and NMES in Burlington — modalities incorporated when clinically indicated within an individualized physiotherapy plan.',
   },
   {
     slug: 'pre-and-post-surgical-rehabilitation',
@@ -228,7 +228,7 @@ export const SERVICES: Service[] = [
       'Coordination with your surgical team where appropriate.',
     ],
     metaDescription:
-      'Pre and post-surgical rehabilitation in Burlington, ON — progressive physiotherapy planned around your condition, surgical protocol and goals. Athix Physio & Sports Rehab.',
+      'Pre and post-surgical rehabilitation in Burlington, ON — progressive physiotherapy planned around your condition, surgical protocol and goals.',
   },
 ];
 

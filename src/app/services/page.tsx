@@ -12,7 +12,7 @@ import { CtaBand } from '@/components/CtaBand';
 export const metadata = pageMetadata({
   title: 'Physiotherapy Services in Burlington',
   description:
-    'Neuro-fascial release, soft tissue and myofascial release, dry needling and acupuncture, joint mobilization, strength and mobility programs, cupping, therapeutic modalities and pre/post-surgical rehab — Athix Physio & Sports Rehab, Burlington.',
+    'Physiotherapy services in Burlington: manual therapy, myofascial release, dry needling and acupuncture, cupping, strength programs and surgical rehab.',
   path: '/services',
 });
 

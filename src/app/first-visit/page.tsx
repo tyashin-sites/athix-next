@@ -14,7 +14,7 @@ import { CtaBand } from '@/components/CtaBand';
 export const metadata = pageMetadata({
   title: 'Your First Visit — What to Expect',
   description:
-    'What happens at your first physiotherapy visit at Athix Physio & Sports Rehab in Burlington: the assessment, what to wear and bring, how long it takes, and what you leave with.',
+    'What happens at your first physiotherapy visit at Athix in Burlington: the assessment, what to wear and bring, and what you leave with.',
   path: '/first-visit',
 });
 
