@@ -16,7 +16,7 @@ import { CtaBand } from '@/components/CtaBand';
 export const metadata = pageMetadata({
   title: 'Sports Rehabilitation & Sports Physiotherapy in Burlington',
   description:
-    'Sports rehabilitation in Burlington, ON — from injury back to the game. Sprains, strains, tendon and joint injuries, overuse injuries; racquet sports, cricket, running, soccer, gym. Athix Physio & Sports Rehab, inside BATTS ATHLETICS BURLINGTON.',
+    'Sports rehabilitation in Burlington, ON for sprains, strains, tendon, joint and overuse injuries, including running, badminton, tennis, soccer and gym injuries.',
   path: '/sports-rehabilitation',
   keywords: ['sports physiotherapy Burlington', 'sports rehab Burlington', 'badminton injury physio', 'cricket injury physiotherapist', 'return to sport rehabilitation Halton'],
 });

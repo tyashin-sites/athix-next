@@ -9,7 +9,7 @@ import { CtaBand } from '@/components/CtaBand';
 export const metadata = pageMetadata({
   title: 'Conditions We Treat',
   description:
-    'Physiotherapy in Burlington for neck and back pain, shoulder and rotator cuff injuries, tennis elbow, hip and groin injuries, knee and ligament injuries, ankle sprains, Achilles and plantar fascia pain. Athix Physio & Sports Rehab.',
+    'Physiotherapy in Burlington for neck, back, shoulder, elbow, hip, groin, knee, ankle and foot conditions, from low back pain to ligament injuries.',
   path: '/conditions',
 });
 

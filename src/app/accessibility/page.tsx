@@ -6,7 +6,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 
 export const metadata = pageMetadata({
   title: 'Accessibility Statement',
-  description: 'Accessibility statement for the Athix Physio & Sports Rehab website — built to WCAG 2.1 AA in the spirit of the AODA — and how to tell us about access needs at the clinic.',
+  description: 'Accessibility statement for the Athix Physio & Sports Rehab website, built to WCAG 2.1 AA, and how to tell us about access needs at the clinic.',
   path: '/accessibility',
 });
 

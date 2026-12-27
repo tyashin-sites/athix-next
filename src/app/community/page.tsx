@@ -10,7 +10,7 @@ import { CtaBand } from '@/components/CtaBand';
 export const metadata = pageMetadata({
   title: 'Community — Cricket, Events & Volunteering',
   description:
-    'Athix Physio & Sports Rehab and Abhishek Thakur, PT in the community: Halton cricket match days, youth and club teams, and community events in Burlington and the surrounding area.',
+    'Athix and Abhishek Thakur, PT in the community: Halton cricket match days, youth and club teams, and community events in and around Burlington.',
   path: '/community',
   keywords: ['Burlington community', 'Halton cricket', 'sports physiotherapy Burlington community', 'Athix community events'],
 });

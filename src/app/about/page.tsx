@@ -10,7 +10,7 @@ import { CtaBand } from '@/components/CtaBand';
 export const metadata = pageMetadata({
   title: 'Meet Your Physiotherapist — Abhishek Thakur, PT',
   description:
-    'Abhishek Thakur, PT — MPT (Ortho & Sports), Dip. AMPT. Registered physiotherapist in Burlington with a movement-focused, neuro-fascial and manual therapy approach to orthopaedic and sports rehabilitation.',
+    'Abhishek Thakur, PT is a registered physiotherapist in Burlington with a movement-focused, manual therapy approach to orthopaedic and sports rehabilitation.',
   path: '/about',
 });
 

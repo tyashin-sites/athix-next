@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { siteConfig } from '@/config/site';
+import { composeTitle, fitDescription } from '@/lib/page-title';
 
 /**
  * ONE canonical host (addendum §3c). The apex is the canonical twin — the
@@ -34,9 +35,11 @@ export type PageMeta = {
 export function pageMetadata(opts: PageMeta): Metadata {
   const url = siteUrl(opts.path);
   const image = opts.image || SITE.defaultOgImage;
+  const description = fitDescription(opts.description);
   return {
-    title: opts.title,
-    description: opts.description,
+    // absolute: composeTitle decides whether the brand fits, not the layout template.
+    title: { absolute: composeTitle(opts.title, SITE.name) },
+    description,
     ...(opts.keywords ? { keywords: opts.keywords } : {}),
     alternates: { canonical: opts.path },
     openGraph: {
@@ -45,13 +48,13 @@ export function pageMetadata(opts: PageMeta): Metadata {
       siteName: SITE.name,
       locale: SITE.locale,
       title: opts.title,
-      description: opts.description,
+      description,
       images: [{ url: image, width: 1200, height: 630 }],
     },
     twitter: {
       card: 'summary_large_image',
       title: opts.title,
-      description: opts.description,
+      description,
       images: [image],
     },
     ...(opts.extra ?? {}),

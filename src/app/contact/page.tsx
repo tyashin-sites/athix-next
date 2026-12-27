@@ -13,7 +13,7 @@ import { GoogleReviewPrompt } from '@/components/GoogleReviewPrompt';
 export const metadata = pageMetadata({
   title: 'Contact & Location',
   description:
-    'Athix Physio & Sports Rehab — 1233 Dillon Road, Burlington, ON L7M 1K6, inside BATTS ATHLETICS BURLINGTON next to the gym area. Book on WhatsApp at (905) 327-7791 or call (905) 906-7791. Wednesday 1–7 PM, Saturday 8:30 AM–1:30 PM, Monday and Friday by appointment.',
+    'Athix Physio & Sports Rehab, 1233 Dillon Road, Burlington, ON L7M 1K6, inside BATTS ATHLETICS BURLINGTON. Book on WhatsApp at (905) 327-7791.',
   path: '/contact',
 });
 

@@ -22,12 +22,12 @@ import { HeroCarousel } from '@/components/HeroCarousel';
 import { GoogleReviewPrompt } from '@/components/GoogleReviewPrompt';
 
 export const metadata = pageMetadata({
-  // The root page does not get the layout's "%s | brand" template, so the brand is
+  // The full brand name does not fit in 60 characters here, so the short form is
   // written out. "Physiotherapy clinic in Burlington" is the query this page owns
   // (Search Console, Nov 2026: position 69 with no page using the phrase).
-  title: 'Physiotherapy Clinic in Burlington, ON | Athix Physio & Sports Rehab',
+  title: 'Physiotherapy Clinic in Burlington, ON | Athix Physio',
   description:
-    'Athix Physio & Sports Rehab is a physiotherapy clinic in Burlington, Ontario, led by registered physiotherapist Abhishek Thakur, PT. Manual therapy, dry needling and acupuncture, and progressive rehabilitation inside BATTS ATHLETICS BURLINGTON. Book on WhatsApp.',
+    'Physiotherapy clinic in Burlington, Ontario, led by registered physiotherapist Abhishek Thakur, PT. Manual therapy, dry needling and rehab. Book on WhatsApp.',
   path: '/',
   keywords: ['physiotherapy clinic Burlington', 'physiotherapy Burlington', 'sports physiotherapy Burlington', 'physiotherapist Burlington Ontario', 'dry needling Burlington', 'sports rehab Halton'],
 });
